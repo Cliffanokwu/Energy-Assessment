@@ -9,11 +9,13 @@ The overarching finding is that the world remains substantially short of its ren
 
 
 
-Target User
+Target User:
+
 The dashboard's intended user is a climate policy analyst operating within an intergovernmental body such as the International Energy Agency or a national environment ministry. Her analytical requirements center on monitoring global decarbonization progress, benchmarking individual countries against internationally agreed targets, and identifying both high-performing and underperforming nations to inform policy briefings and bilateral negotiations. In keeping with the user characteristics commonly attributed to senior policy roles (Ware, 2012), she is technically literate but time-constrained; the dashboard must resolve her standard analytical questions requiring her to construct queries or manipulate raw data.
 
 
-Business Questions Addressed
+Business Questions Addressed:
+
 What share of global electricity comes from renewable versus fossil sources, and how does that compare to international targets? How has the global energy mix evolved over the four decades covered by the dataset?
 
 Which countries lead the world in renewable electricity share? What is the energy source breakdown for any individual country, and how has it changed over time?
